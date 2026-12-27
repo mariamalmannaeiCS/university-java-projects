@@ -28,6 +28,19 @@ This folder contains my Java programming exercises from Chapter 5.
 - Triangle
 - Main_Triangle
 
+### 7. Book
+- Book
+- Main_Book
+  
+### 8. CyclistRacer
+- CyclistRacer
+- Main_CyclistRacer
+
+### 9. HeightWeightRatio
+- HeightWeightRatio
+- Main_HeightWeightRatio
+  
+
 ## Language
 Java
 
